@@ -204,7 +204,7 @@ Ce projet a été réalisé par une équipe de (5 - 1) élèves :
 
 ### **WOLASSE** - Designer UI/UX
 
-### **E.M.B.K.** - Chef de Groupe
+### **EMODJEU MIAFO BRANDON KENEDY** - Chef de Groupe
 
 ## Informations Académiques
 
@@ -217,7 +217,7 @@ Ce projet a été réalisé par une équipe de (5 - 1) élèves :
 
 ### Crédits
 
-- **Equipe de développement** :KEPSEU, MVOGO, SIMO(n'a pas participé), WOLASSE, E.M.B.K.
+- **Equipe de développement** :KEPSEU, MVOGO, SIMO(n'a pas participé), WOLASSE, EMODJEU MIAFO BRANDON KENEDY.
 - **Icones** : Feather Icons
 - **Framework CSS** : Tailwind CSS
 - **Photos** : AI generated
